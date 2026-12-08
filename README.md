@@ -9,7 +9,7 @@ This is a WhatsApp bot built using the Baileys library for group management, inc
 </div> 
 
 <div align="center"> 
-    <img src="https://github.com/Ricky-devprod/VALENHART-MD/blob/main/assets/bot_image.jpg" alt="VALENHART MD" height="300"> 
+    <img src="https://github.com/Ricky-devprod/VALENHART-MD/blob/main/assets/alfred_1.jpg" alt="VALENHART MD" height="300"> 
   </a> 
 </div>
 
