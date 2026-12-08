@@ -1,0 +1,15 @@
+services:
+  alfred:
+    build: .
+    container_name: valenhart-alfred
+    restart: unless-stopped
+    # Requis la 1re fois pour saisir le numéro / voir le code de jumelage
+    stdin_open: true
+    tty: true
+    environment:
+      - TZ=Africa/Douala
+      # Numéro WhatsApp du bot, sans + ni espaces (ex: 237600000000)
+      - PHONE_NUMBER=${PHONE_NUMBER:-}
+    volumes:
+      - ./session:/app/session
+      - ./data:/app/data

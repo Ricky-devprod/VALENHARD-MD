@@ -1,0 +1,11 @@
+node_modules
+session
+tmp
+temp
+*.log
+.git
+.env
+.vscode
+.idea
+Dockerfile
+docker-compose.yml
